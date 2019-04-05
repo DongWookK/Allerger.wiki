@@ -1,14 +1,11 @@
 ### Contents 
 
-* Simple Usability(OCR)
-* Translate English ingredient list to korean
-* Show ingredient List
-* Warning Dangerous Ingredients about allergy 
 
-### Key features 
+
+### Key features
 
 * OCR for simple usability
-사진
+* Translate English ingredient list to korean
 * food ingredients DataBase
-사진
 * Imported food is the target.
+* Warning Dangerous Ingredients about allergy 
