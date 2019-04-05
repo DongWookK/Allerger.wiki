@@ -1,5 +1,5 @@
 ### Key features
-
+* Focused imported food that have English ingredient list
 * OCR for simple usability
 * Translate English ingredient list to korean
 * food ingredients DataBase
