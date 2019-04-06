@@ -26,7 +26,7 @@ User should take a picture follow the cam's guide line
   
   
   
-![](https://postfiles.pstatic.net/MjAxOTA0MDVfMjY2/MDAxNTU0NDY3MzE3ODYx.at0KHMKsRZqr-A1C-A3pYEtROfnbXK4SfhXaA-ouBp4g.ZCwycWbIOy_pjb_Vd-XYmtyazIn0FzWo6bJYbedu4M4g.PNG.dream4gstar/KakaoTalk_20190405_200853838.png?type=w773)  
+![](https://postfiles.pstatic.net/MjAxOTA0MDZfMTc3/MDAxNTU0NTUyMzY5Mjgy.rWNB9j2ebCIBhLE3XADf8prYrnWax009x61AYoF84Cog.cqokYHxBGkRe_fiLiFCV29qIgM9Q7e9-O3LKU_GR-Bwg.PNG.dream4gstar/KakaoTalk_20190406_192852901.png?type=w773)  
   
 4) Result activity  
 All of ingredients list are showed on this activity in korean.  
