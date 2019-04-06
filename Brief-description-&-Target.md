@@ -5,7 +5,7 @@ As many imported food products enter the domestic market, consumers often have d
 
 ### Target 
 
-* All of imported food consumer
-* Imported food’s English ingredient list
+* All of korean traveler
+* Food’s English ingredient list
 
 
