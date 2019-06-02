@@ -1,36 +1,22 @@
 ### Key features
-* Focused imported food that have English ingredient list
-* OCR for simple usability
-* Translate English ingredient list to korean
-* food ingredients DataBase
-* Warning Dangerous Ingredients about allergy 
+* Android application about food allergy
+* OCR [Tess-two]
+* implement Food ingredients DataBase
+* Support Allergy information search by android WebView
 
 ### Contents 
-![](https://postfiles.pstatic.net/MjAxOTA0MDVfNjEg/MDAxNTU0NDY1MDk4NjUz.NxQ1qVpFa1HZXVIFXj--mHbHMCM_eF-cUONsCw9K25Ug.abu2hIXqx-Ac4VFUWOhHGDk1JmdJR-ItTeZpf0UmXYcg.PNG.dream4gstar/SE-2baff7db-8456-492e-963a-40bb5904e843.png?type=w773)  
   
-1) Loading activity of App 
+1) Main activitiy of Allerger 
   
+![](https://postfiles.pstatic.net/MjAxOTA2MDJfMjA3/MDAxNTU5NDc4NDI1Mjg0.0jb_fcIhxNcrmkiAkCwyAHl27OQAzC7_qe1XLAdtMOUg.-PYXvdGgjCYW7LdmTJhgkTzcEb1IlODaU0Yq2gU1ULYg.GIF.dream4gstar/2.gif?type=w773)  
   
+2) Ingredients analysis go on by smartphone camera 
+Simply identifiy food's allergy ingredient
   
-![](https://postfiles.pstatic.net/MjAxOTA0MDVfMjA3/MDAxNTU0NDY0OTc3MjA5.wRoEMuytgwYRW0unQvUjNYY_LxYMJJzHCF2RNAlWq7Qg.0oU1-MHn1Cwzd3w3g_CU7J4Txcm313h3oI3B06tWXi0g.PNG.dream4gstar/KakaoTalk_20190405_194116040.png?type=w773)  
+
+![](https://postfiles.pstatic.net/MjAxOTA2MDJfMTMz/MDAxNTU5NDc5OTk3NjEx.ItQ349iUlRs1Z7bptTisv-vBMVV3nFL6W8M2oee_ILUg.9AFAv4tOSzr09LQC2mWFDFFgITMzoZJqtUMNKMmmghYg.JPEG.dream4gstar/SE-deb8a5db-a18c-4540-8e18-fa661380847f.jpg?type=w773)  
   
-2) Ingredients analysis go on by picture.  
-User can choose way of pick picture of ingredients list
-  
-  
-  
-![](https://postfiles.pstatic.net/MjAxOTA0MDVfMjky/MDAxNTU0NDY2NjU4NjQx.X2LsHRjsur1uR3k5ge7ZI9ZxkkkN4X-znUptmmUk3m0g.VKf8S9HSKhLCedEtClqMVIvmE6D0_ALfysLX_AX9qMIg.PNG.dream4gstar/KakaoTalk_20190405_205630021.png?type=w773)  
-  
-3) if User Select "Take a photo" option,  
-User should take a picture follow the cam's guide line
-  
-  
-  
-![](https://postfiles.pstatic.net/MjAxOTA0MDZfMTc3/MDAxNTU0NTUyMzY5Mjgy.rWNB9j2ebCIBhLE3XADf8prYrnWax009x61AYoF84Cog.cqokYHxBGkRe_fiLiFCV29qIgM9Q7e9-O3LKU_GR-Bwg.PNG.dream4gstar/KakaoTalk_20190406_192852901.png?type=w773)  
-  
-4) Result activity  
-All of ingredients list are showed on this activity in korean.  
-Also follow the list, show corresponding food allergy
+
 
 
 
