@@ -9,3 +9,12 @@ Team memeber
 * 차재욱 201533672 ckwodnr115@naver.com
 * 최형규 201233660 fabric93@naver.com
 
+<br><h2>License</h2>
+
+<b>implementation 'com.rmtheis:tess-two:9.0.0'</b>
+- This software depends on other packages that may be licensed under different open source licenses. Tesseract uses Leptonica library which essentially uses a BSD 2-clause license.
+
+<b>implementation 'com.github.bumptech.glide:glide:3.7.0'</b>
+- BSD, part MIT and Apache 2.0.
+
+<b>See the LICENSE file for details.</b>
